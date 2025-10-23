@@ -6,6 +6,7 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
+	<title>SvelteKit RBAC Example</title>
 </svelte:head>
 
 {@render children?.()}
